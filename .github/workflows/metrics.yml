@@ -46,6 +46,9 @@ jobs:
           repositories_affiliations: owner, collaborator
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
+          # Year-labeled contribution rows (current year and last year).
+          plugin_calendar: yes
+          plugin_calendar_limit: 2
           plugin_languages: yes
           plugin_languages_indepth: no
           plugin_languages_sections: most-used
