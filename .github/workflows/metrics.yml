@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: metrics
+  cancel-in-progress: false
+
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
@@ -23,6 +27,29 @@ jobs:
           else
             echo "present=false" >> "$GITHUB_OUTPUT"
             echo "METRICS_TOKEN is unset. The README keeps the placeholder chart until this secret exists."
+          fi
+
+      - name: Checkout
+        if: steps.token.outputs.present == 'true'
+        uses: actions/checkout@v4
+
+      - name: Render headline metrics
+        if: steps.token.outputs.present == 'true'
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: python3 .github/scripts/render-headline.py
+
+      - name: Commit headline metrics
+        if: steps.token.outputs.present == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-headline.svg
+          if git diff --staged --quiet; then
+            echo "headline SVG unchanged"
+          else
+            git commit -m "Update GitHub headline metrics"
+            git push
           fi
 
       - name: Render GitHub metrics

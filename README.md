@@ -53,6 +53,8 @@ Open source: [Synapse](https://github.com/americanexpress/synapse)
 
 ## GitHub Analytics
 
+![Commits in the past year](./github-headline.svg)
+
 ![GitHub metrics](./github-metrics.svg)
 
 Public contribution graph:
