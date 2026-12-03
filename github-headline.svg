@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="250" viewBox="0 0 850 250" role="img" aria-labelledby="title desc">
-  <title id="title">16,977 commits in the past year</title>
-  <desc id="desc">16,977 commits in the past year (Past 12 months  ·  Dec 3, 2025 – Dec 2, 2026). 60 repositories contributed to, 16-day current streak, 141-day best streak.</desc>
+  <title id="title">17,196 commits in the past year</title>
+  <desc id="desc">17,196 commits in the past year (Past 12 months  ·  Dec 4, 2025 – Dec 3, 2026). 60 repositories contributed to, 17-day current streak, 141-day best streak.</desc>
   <defs>
     <clipPath id="card">
       <rect width="850" height="250" rx="12" ry="12"/>
@@ -12,13 +12,13 @@
     <rect width="850" height="4" fill="#6B8E23"/>
   </g>
   <rect x="0.5" y="0.5" width="849" height="249" rx="12" ry="12" fill="none" stroke="#30363d" stroke-width="1"/>
-  <text x="425" y="40" text-anchor="middle" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" letter-spacing="0.8">Past 12 months  ·  Dec 3, 2025 – Dec 2, 2026</text>
-  <text x="425" y="118" text-anchor="middle" fill="#6B8E23" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="72" font-weight="700">16,977</text>
+  <text x="425" y="40" text-anchor="middle" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" letter-spacing="0.8">Past 12 months  ·  Dec 4, 2025 – Dec 3, 2026</text>
+  <text x="425" y="118" text-anchor="middle" fill="#6B8E23" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="72" font-weight="700">17,196</text>
   <text x="425" y="150" text-anchor="middle" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="2.2">COMMITS IN THE PAST YEAR</text>
   <line x1="80" y1="178" x2="770" y2="178" stroke="#21262d" stroke-width="1"/>
   <text x="185" y="214" text-anchor="middle" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700">60</text>
   <text x="185" y="234" text-anchor="middle" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Repos contributed to</text>
-  <text x="425" y="214" text-anchor="middle" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700">16 days</text>
+  <text x="425" y="214" text-anchor="middle" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700">17 days</text>
   <text x="425" y="234" text-anchor="middle" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Current streak</text>
   <text x="665" y="214" text-anchor="middle" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700">141 days</text>
   <text x="665" y="234" text-anchor="middle" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Best streak</text>
